@@ -157,10 +157,6 @@ export default function OpsConsolePage() {
   }, [selected?.messages.length, selectedId]);
 
   const handleSyncNdrs = async () => {
-    if (!tmsKey.trim()) {
-      showToast("Please enter your TMS Sandbox API Key first.");
-      return;
-    }
     setSyncing(true);
     try {
       const res = await fetch("/api/conversations", {
@@ -265,10 +261,6 @@ export default function OpsConsolePage() {
   };
 
   const handleCreateTestNdr = async () => {
-    if (!tmsKey.trim()) {
-      showToast("Please enter your TMS Sandbox API Key first.");
-      return;
-    }
     setCreatingNdr(true);
     try {
       const res = await fetch("/api/sandbox-ndr", {
