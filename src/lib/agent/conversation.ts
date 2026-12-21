@@ -478,7 +478,7 @@ export async function processCustomerMessage(
         });
         state.timeline.push({
           id: `tl-${Date.now()}-optout-sync`,
-          type: "opt_out",
+          type: "opted_out",
           description: "Synced OPTED_OUT status from TMS sandbox.",
           timestamp: new Date().toISOString(),
         });
